@@ -1,1 +1,272 @@
-{}
+{
+ "ocds-9t57fa-178682": {
+  "buyer": "ESKOM",
+  "closes": "2027-12-31T11:00:00+00:00",
+  "description": "SUPPLY AND DELIVERY OF STATIONERY AT TUTUKA POWER STATION FOR A PERIOD OF FIVE (5) YEARS",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=a56bdeec-7f45-4cae-8d92-af2748afe2c2.pdf&downloadedFileName=Cancellation%20letter.pdf",
+  "number": "E3350GXMPTUTcancel",
+  "ocid": "ocds-9t57fa-178682",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-179089": {
+  "buyer": "Cederberg Municipality",
+  "closes": "2027-01-18T12:00:00+00:00",
+  "description": "SUPPLY, DELIVERY, INSTALLATION AND MAINTENANCE OF MULTI-FUNCTIONAL PRINTER DEVICES",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=8f2e25c0-6358-4924-869d-100431b1cd37.pdf&downloadedFileName=CED%2029-2026-2027%20ADVERT.pdf",
+  "number": "CED 29/2026-2027",
+  "ocid": "ocds-9t57fa-179089",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-179749": {
+  "buyer": "Drakenstein Municipality",
+  "closes": "2027-01-28T10:00:00+00:00",
+  "description": "Printing, Inserting and mailing of Consumer Accounts Services for a period up to 30 June 2030",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=b32b08c9-5a08-4bbb-a765-bfe0d353edc3.pdf&downloadedFileName=ADVERTENSIE%20-%20INC%203%20-%202026.pdf",
+  "number": "INC 3/2026",
+  "ocid": "ocds-9t57fa-179749",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-180777": {
+  "buyer": "Council for Scientific and Industrial Research (CSIR)",
+  "closes": "2027-01-11T16:30:00+00:00",
+  "description": "Expression of Interest (EOI) For Supply of Printed Circuit Board (PCB) Manufacturing Services for Multi-Layer PCBs Manufactured Using High-Frequency Circuit Materials for the CSIR for a Period of Five (5) Years",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=9522ad0a-734c-435d-990c-a76a2283bfec.pdf&downloadedFileName=EOI%20NO%208134-11-01-2027.pdf",
+  "number": "CSIR EOI 8134/11/01/2027",
+  "ocid": "ocds-9t57fa-180777",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-180885": {
+  "buyer": "Government Printing Works",
+  "closes": "2027-01-20T11:00:00+00:00",
+  "description": "APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR THE MAINTENANCE OF A FIXED ASSET REGISTER (FAR), TENDER ADMINISTRATION SUPPORT AND COMPLIANCE FOR THE GOVERNMENT PRINTING WORKS FOR A PERIOD OF THREE (3) YEARS",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=10829684-b306-4a0e-91bd-9aa9c608beda.pdf&downloadedFileName=Professional%20Support%20for%20assets%20tender%20adminstration%20and%20compliance%20services%20v2611.pdf",
+  "number": "GPW-2026/27-09",
+  "ocid": "ocds-9t57fa-180885",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181083": {
+  "buyer": "ESKOM",
+  "closes": "2026-12-31T10:00:00+00:00",
+  "description": "Notice of Successful and Non successful bidders - Provision of non-electronic, internal and external signages at three Eskom Corporate sites (MWP, EAL and ERIC) for period of 5 years",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=766d482d-252d-4e0b-8d63-aaf044d28f1e.pdf&downloadedFileName=Regret%20Letter%20Template%20for%20Unsuccessful%20Suppliers%20Non-electronic%20Signage.pdf",
+  "number": "E2528GCDMWP",
+  "ocid": "ocds-9t57fa-181083",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181097": {
+  "buyer": "South African Social Security Agency",
+  "closes": "2027-01-21T11:00:00+00:00",
+  "description": "INVITATION OF SUPPLIERS TO BID FOR THE SUPPLY AND DELIVERY OF STATIONERY FOR SASSA \u2013EASTERN CAPE REGION FOR A PERIOD OF 36 MONTHS.",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=105a5cb1-532b-4d60-91df-4a34b25c9689.pdf&downloadedFileName=Final%20Bid%20Document%20-%20SASSA%2005-26-SCM-EC%20-%20Stationery%203%20December%202026.pdf",
+  "number": "SASSA 05-26-SCM-EC",
+  "ocid": "ocds-9t57fa-181097",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181241": {
+  "buyer": "Mogale City Local Municipality",
+  "closes": "2027-02-09T11:00:00+00:00",
+  "description": "TENDERS ARE HEREBY INVITED FOR THE APPOINTMENT OF A SUITABLY EXPERIENCED SERVICE PROVIDER TO REDESIGN AND REDEVELOP THE OFFICIAL MOGALE CITY LOCAL MUNICIPALITY WEBSITE (EXCLUDING WEBSITE HOSTING) ON A ONCE-OFF BASIS.",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=51d4139c-ff0a-45bc-9db9-1af90da2e004.pdf&downloadedFileName=TENDER%20DOCUMENT%20CORP%20%28CC%29%2003-2027.pdf",
+  "number": "CORP CC 03/2027",
+  "ocid": "ocds-9t57fa-181241",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181419": {
+  "buyer": "Makhado Local Municipality",
+  "closes": "2027-01-15T12:00:00+00:00",
+  "description": "Re-advertisement: printing and posting of consumer statement for a period of three (03) years",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=b64e9e10-075e-4e08-9461-de5fe62b031b.pdf&downloadedFileName=SOWETAN%203%20DEC.pdf",
+  "number": "64 OF 2026",
+  "ocid": "ocds-9t57fa-181419",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181439": {
+  "buyer": "Gert Sibande District Municipality",
+  "closes": "2027-01-20T12:00:00+00:00",
+  "description": "APPOINTMENT OF A PANEL OF SERVICE PROVIDERS FOR THE SUPPLY AND DELIVERY OF STATIONERY FOR A PERIOD OF SIX MONTHS, AS AN WHEN IT IS REQUIRED",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=046f68ee-eb9e-4019-8b4f-06af9db0a494.pdf&downloadedFileName=TENDER%20DOCUMENT%20FOR%20GSDM%2058-2026%20SUPPLY%20AND%20DELIVERY%20OF%20STATIONERY%20AS%20AN%20WHEN%20REQUORED%20FOR%2036%20MONTHS.pdf",
+  "number": "GSDM 58/2026",
+  "ocid": "ocds-9t57fa-181439",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181455": {
+  "buyer": "National Research Foundation",
+  "closes": "2027-01-15T11:00:00+00:00",
+  "description": "APPOINTMENT OF A CIDB GRADE 2 SK (OR HIGHER) SERVICE PROVIDER TO MANUFACTURE, SUPPLY, ERECT NEW SIGNAGE AND REMOVE OBSOLETE SIGNAGE AT THE NRF DIDACTA BUILDING, 211 NANA SITA STREET, PRETORIA.",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=e8520285-9e42-4711-b0e1-3cb38137ba99.pdf&downloadedFileName=RFQ-158-2026-2027%20-%20APPOINTMENT%20OF%20A%20CIDB%20GRADE%202%20SK%20%28OR%20HIGHER%29%20SERVICE%20PROVIDER.pdf",
+  "number": "RFQ-158-2026-2027",
+  "ocid": "ocds-9t57fa-181455",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181502": {
+  "buyer": "Limpopo - Economic Development Environment & Tourism",
+  "closes": "2027-01-28T11:00:00+00:00",
+  "description": "APPOINTMENT OF MAXIMUM OF FIVE PANEL OF SERVICE PROVIDERS TO DESIGN, MANUFACTURE, AND INSTALLATION OF TOURISM SIGNAGES FOR A PERIOD OF THREE (3) YEARS",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=d54520c0-7785-4415-bf93-3625d632db83.pdf&downloadedFileName=BID%20DOCUMENT%20EDET%20332-2026.pdf",
+  "number": "EDET 332/2026",
+  "ocid": "ocds-9t57fa-181502",
+  "province": "Limpopo",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181782": {
+  "buyer": "MKHAMBATHINI LOCAL MUNICIPALITY",
+  "closes": "2027-01-22T12:00:00+00:00",
+  "description": "Appointment of a service provider to place advertisement in the print media for a period of 36 months.",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=d895c892-1bfc-4d0c-8f2d-ce64ec75a008.pdf&downloadedFileName=Advert%20-%20service%20provider%20for%20print%20media.pdf",
+  "number": "MKH005/2026/27",
+  "ocid": "ocds-9t57fa-181782",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-181829": {
+  "buyer": "South African Council for Natural Scientific Professions",
+  "closes": "2026-12-23T14:00:00+00:00",
+  "description": "APPOINTMENT OF SERVICE PROVIDER FOR THE PRODUCTION AND PRINTING OF SACNASP ANNUAL REPORT, ANNUAL PERFORMANCE PLANS, MID TERM PLAN AND AD HOC MARKETING AND GOVERNANCE DOCUMENTS FOR A PERIOD OF THREE (3 YEARS).",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=f635dedc-1059-43a0-9a48-826f9149f11b.pdf&downloadedFileName=SAC2612-018%20Document%20Production.pdf",
+  "number": "SAC2612-018",
+  "ocid": "ocds-9t57fa-181829",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182009": {
+  "buyer": "Ekurhuleni East Tvet College",
+  "closes": "2027-01-19T11:00:00+00:00",
+  "description": "Appointment of a service provider for Leasing of Printers for a period of sixty (60) months.",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=0f115d5f-337f-4a10-8980-e4f9aa33667f.pdf&downloadedFileName=EEC-T11-2026%20%20SIGNED%20ADVERT%20%28APP%20OF%20A%20SERVICE%20PROVIDER%20FOR%20LEASING%20OF%20PRINTERS%29.pdf",
+  "number": "EEC/T11/2026",
+  "ocid": "ocds-9t57fa-182009",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182023": {
+  "buyer": "Gauteng - Sport Arts Culture and Recreation",
+  "closes": "2027-02-05T11:00:00+00:00",
+  "description": "ESTABLISHMENT OF A PANEL OF PRE-QUALIFIED LIST OF SERVICE PROVIDERS TO SUPPLY AND DELIVER LIBRARY BOOKS, NEWSPAPERS, PERIODICALS, AUDIOVISUAL AND OTHER PRINTED INFORMATION RESOURCES FOR THE DEPARTMENT OF SPORT ARTS CULTURE AND RECREATION FOR A FIXED PERIOD OF 36 MONTHS",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=fb7ef282-52a3-477d-ab8f-b05874b1a325.pdf&downloadedFileName=GT%20GDSACR%20071%202026%20-%20Section%201.pdf",
+  "number": "GT/GDSACR/071/2026",
+  "ocid": "ocds-9t57fa-182023",
+  "province": "Gauteng",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182099": {
+  "buyer": "Government Printing Works",
+  "closes": "2027-01-28T11:00:00+00:00",
+  "description": "APPOINTMENT OF A SERVICE PROVIDER FOR THE MANUFACTURE, SUPPLY, INSTALLATION AND COMMISSIONING OF A NEW AND COMPLETE ELECTRONIC TRAVEL DOCUMENT BOOKLET MANUFACTURING PRODUCTION SYSTEM AT THE GOVERNMENT PRINTING WORKS AND TO PROVIDE SUPPORT AND MAINTENANCE FOR A PERIOD FOR A PERIOD FOR 5 YEARS",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=fe844321-8d49-46e3-8de6-3fff32280ffc.pdf&downloadedFileName=TOR_Passport%20Booklet%20Manufacturing.pdf",
+  "number": "GPW-2026/27-10",
+  "ocid": "ocds-9t57fa-182099",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182201": {
+  "buyer": "National Economic Development and Labour Council",
+  "closes": "2027-01-26T11:00:00+00:00",
+  "description": "SUPPLY AND DELIVERY OF STATIONERY AND OTHER CONSUMABLES FOR NATIONAL DIALOGUE",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=d80f5c3b-c4f4-4c79-a4a6-6bd3e6aa7b57.zip&downloadedFileName=Tender%20documents%20for%20stationery%20-%20Copy.zip",
+  "number": "NEDLAC 2026/27/11",
+  "ocid": "ocds-9t57fa-182201",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182220": {
+  "buyer": "National Economic Development and Labour Council",
+  "closes": "2027-02-02T11:00:00+00:00",
+  "description": "SUPPLY AND DELIVER LARGE-FORMAT VENUE, EVENT AND MEDIA BRANDING MATERIALS FOR NATIONAL DIALOGUE",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=8761744c-f0ba-49b5-9960-ca2af60d3a5d.zip&downloadedFileName=Bid%20doc%20event%20and%20media%20branding%20adv.zip",
+  "number": "NEDLAC 2026/27/13",
+  "ocid": "ocds-9t57fa-182220",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182225": {
+  "buyer": "National Economic Development and Labour Council",
+  "closes": "2027-02-02T11:00:00+00:00",
+  "description": "SUPPLY AND DELIVER MOBILISATION AND PUBLIC-INFORMATION PRINTING MATERIALS FOR NATIONAL DIALOGUE",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=11caee09-e9e0-4574-add6-ac1f38b46025.zip&downloadedFileName=Bid%20doc%20mobilisation%20and%20public%20info%20adv.zip",
+  "number": "NEDLAC 2026/27/14",
+  "ocid": "ocds-9t57fa-182225",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182227": {
+  "buyer": "National Economic Development and Labour Council",
+  "closes": "2027-02-02T11:00:00+00:00",
+  "description": "SUPPLY AND DELIVER STAFF, OPERATIONAL AND PROMOTIONAL BRANDING MATERIALS FOR NATIONAL DIALOGUE",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=de5fc97e-cff9-4c74-ae4c-737da095a8e9.zip&downloadedFileName=Bid%20doc%20for%20staff%20opera%20and%20promo%20branding%20adv.zip",
+  "number": "NEDLAC 2026/27/15",
+  "ocid": "ocds-9t57fa-182227",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182273": {
+  "buyer": "Amajuba District Municipality",
+  "closes": "2026-12-22T12:00:00+00:00",
+  "description": "DESIGN, LAYOUT, PRINT AND DELIVERY OF 3000 CALENDARS, 100 DESKPADS AND 300 DIARIES",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=9533c0bf-ef55-4833-a1da-72e30f9b0afd.pdf&downloadedFileName=Q2026%2016%20Design%20layout%20print%20and%20delivery%20of%20calendars%20desktop%20pads%20and%20diaries.pdf",
+  "number": "Q2026/16",
+  "ocid": "ocds-9t57fa-182273",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182433": {
+  "buyer": "Independent Development Trust",
+  "closes": "2026-12-22T12:00:00+00:00",
+  "description": "Appointment of a Disaster Recovery Expert (Lot 1) and a Project Management Consulting Expert (Lot 2) for the Independent Development Trust",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=f8b300a9-1b82-4e6f-95df-8aa2e662d04b.pdf&downloadedFileName=RFQ%20For%20Appointment%20of%20a%20Disaster%20Recovery%20.pdf",
+  "number": "IDT-HO-IT-11-15-2026",
+  "ocid": "ocds-9t57fa-182433",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182470": {
+  "buyer": "Independent Development Trust",
+  "closes": "2026-12-22T12:00:00+00:00",
+  "description": "APPOINTMENT OF A SERVICE PROVIDER FOR THE MIGRATION OF IDT\u2019S ON-PREMISES MICROSOFT EXCHANGE 2013 ENVIRONMENT TO EXCHANGE ONLINE WITHIN THE IDT MICROSOFT 365 TENANT, INCLUDING PROJECT MANAGEMENT, EXCHANGE SPECIALIST SUPPORT AND DOCUMENTATION, TO BE DELIVERED WITHIN THREE (3) MONTHS FROM THE DATE OF AWARD",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=a18bb265-242e-4b7a-96f0-2221b8a943ce.pdf&downloadedFileName=IDT-HO-ICT-MIGRATION-15%20DECEMBER%202026.pdf",
+  "number": "IDT-HO-ICT-MIGRATION-15 DECEMBER 2026",
+  "ocid": "ocds-9t57fa-182470",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182474": {
+  "buyer": "Independent Development Trust",
+  "closes": "2026-12-22T12:00:00+00:00",
+  "description": "PROCUREMENT FOR THE DISASTER RECOVERY AS A SERVICE (DRaaS)",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=0ad06b85-ee36-466d-a297-c5d2c9404b8b.pdf&downloadedFileName=IDT-HO-ICT-PRF%20DraaS-15-12-2026.pdf",
+  "number": "IDT-HO-ICT- PRF DraaS -15-12 2026",
+  "ocid": "ocds-9t57fa-182474",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182480": {
+  "buyer": "Independent Development Trust",
+  "closes": "2026-12-22T12:00:00+00:00",
+  "description": "PROCUMENT FOR THE SHAREPOINT ONLINE SERVICES",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=0e005c6c-ee62-4c5b-a08c-4734b75c89f9.pdf&downloadedFileName=IDT-HO-ICT-SHAREPOINT%20ONLINE%20SERVICES-15-12-2026.pdf",
+  "number": "IDT-HO-ICT-SHAREPOINT ONLINE SERVICES-15-12-2026",
+  "ocid": "ocds-9t57fa-182480",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182500": {
+  "buyer": "Air Traffic and Navigation Services Company Limited",
+  "closes": "2027-01-15T11:00:00+00:00",
+  "description": "Appointment of a Service Provider for the Supply and Delivery of Safety, Health & Environment Unit Stationery",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=1c24260c-55d3-428e-a8d0-bdbede135f5b.pdf&downloadedFileName=RFQ%20for%20ATNS%20SHE%20Stationery.pdf",
+  "number": "ATNS/RFQ16/2026/27-Stationery",
+  "ocid": "ocds-9t57fa-182500",
+  "province": "National",
+  "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ }
+}
