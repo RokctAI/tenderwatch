@@ -268,5 +268,25 @@
   "ocid": "ocds-9t57fa-182500",
   "province": "National",
   "sent_at": "2026-12-16T01:59:55.957006+00:00"
+ },
+ "ocds-9t57fa-182593": {
+  "buyer": "Nongoma Local Municipality",
+  "closes": "2027-01-15T12:00:00+00:00",
+  "description": "DESIGN, SUPPLY AND PRINTING OF MUNICIPAL BRANDED CALENDARS AND DIARIES FOR 2027.",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=766de730-8136-424e-92b5-767ab26e5426.pdf&downloadedFileName=9-1-1-RFQ115-2026-27-Provision-of-Municipal-Branded-Calendars-and-Diaries-for-2027.pdf",
+  "number": "9/1/1-RFQ115/2025/26",
+  "ocid": "ocds-9t57fa-182593",
+  "province": "National",
+  "sent_at": "2026-12-22T13:38:57.393772+00:00"
+ },
+ "ocds-9t57fa-182792": {
+  "buyer": "Commission for Conciliation Mediation & Arbitration",
+  "closes": "2027-02-01T11:00:00+00:00",
+  "description": "THE APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF PRINTING, SUPPLY AND DELIVERY OF A4 CASE FILES WITH LABELS AND CLIPS TO VARIOUS CCMA OFFICES (NATIONAL CONTRACT) FOR A PERIOD OF 36 MONTHS.",
+  "link": "https://www.etenders.gov.za/home/Download?blobName=45b46ae4-39cf-40a7-8452-cea65d35bb84.pdf&downloadedFileName=BID%20DOCUMENT-THE%20APPOINTMENT%20OF%20A%20SERVICE%20PROVIDER%20FOR%20THE%20PROVISION%20OF%20PRINTING%20SUPPLY%20AND%20DELIVERY%20OF%20A4%20CASE%20FILES%20WITH%20LABELS%20AND%20CLIPS%20TO%20VARIOUS%20CCMA%20RE-ADVE.pdf",
+  "number": "CCMA/2026/05/DR (C)",
+  "ocid": "ocds-9t57fa-182792",
+  "province": "National",
+  "sent_at": "2026-12-22T13:38:57.393772+00:00"
  }
 }
